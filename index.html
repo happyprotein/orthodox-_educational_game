@@ -256,7 +256,8 @@ const SFX={
 // ---------- music: Byzantine chant (recordings in assets/music/, else synthesized ison + melos) ----------
 const MUS={on:true,cur:null,el:null,syn:null,bad:{},gain:null,lock:null,bg:null,vol:.3,duck:1};
 try{if(localStorage.getItem('nijote_pojanje')==='0')MUS.on=false}catch(e){}
-const BGTRACK={kelija:'atos',biblioteka:'atos',nikeja:'nikeja',pristaniste:'nikeja',odaje:'nikeja',skriptorijum:'nikeja',bazilika:'nikeja',nikolaj_molitva:'nikeja',dvoriste:'nikeja',zidine:'nikeja',hodnik:'atos',sala:'sabor',tajac:'tisina',brod:'tisina',sumrak:'tisina'};
+const BGALT={efrosinija_kuca:'pristaniste'};
+const BGTRACK={efrosinija_kuca:'nikeja',kelija:'atos',biblioteka:'atos',nikeja:'nikeja',pristaniste:'nikeja',odaje:'nikeja',skriptorijum:'nikeja',bazilika:'nikeja',nikolaj_molitva:'nikeja',dvoriste:'nikeja',zidine:'nikeja',hodnik:'atos',sala:'sabor',tajac:'tisina',brod:'tisina',sumrak:'tisina'};
 BGTRACK.nikolaj_molitva='tisina';Object.assign(BGTRACK,{soba:'tisina',filon_molitva:'tisina',portik:'nikeja',gozba:'nikeja',poljubac:'tisina'});
 // modes in cents above the ison: soft diatonic (plagal 1st), hard chromatic (plagal 2nd)
 const MODES={
@@ -358,7 +359,7 @@ function sym(kind,dir){
     if(kind==='vrana'){tone(520,.18,'sawtooth',.03,0,.7);tone(470,.22,'sawtooth',.03,.25,.7)}else noise(.5,.12,1800)})}
 }
 function shakeP(){const p=$('por');p.classList.remove('shake');void p.offsetWidth;p.classList.add('shake')}
-function setBg(k){if(BGTRACK[k]!==undefined){MUS.bg=k;if(!MUS.lock&&!document.getElementById('stage').classList.contains('menu'))music(BGTRACK[k])}const a=$(bgFlip?'bg1':'bg2'),b=$(bgFlip?'bg2':'bg1');a.style.backgroundImage=`url(assets/bg/${k}.jpg)`;a.style.opacity=1;b.style.opacity=0;bgFlip=!bgFlip}
+function setBg(k){if(BGTRACK[k]!==undefined){MUS.bg=k;if(!MUS.lock&&!document.getElementById('stage').classList.contains('menu'))music(BGTRACK[k])}const a=$(bgFlip?'bg1':'bg2'),b=$(bgFlip?'bg2':'bg1');a.style.backgroundImage=`url(assets/bg/${k}.jpg)`+(BGALT[k]?`, url(assets/bg/${BGALT[k]}.jpg)`:'');a.style.opacity=1;b.style.opacity=0;bgFlip=!bgFlip}
 function setPor(p){const el=$('por');if(!p){el.classList.remove('on','talk');curP=null;setPos('c');return}if(curP===p){el.classList.add('on');return}curP=p;el.classList.remove('on');el.src=`assets/ch/${p}.webp`;el.onload=()=>el.classList.add('on')}
 
 function next(){
@@ -394,12 +395,14 @@ function next(){
 }
 
 // ---------- dialogue ----------
+let lastS=null,lastPos='c';
 function say(c){
   $('ctrl').classList.remove('on');$('more').style.display='';
   const who=c.s?C[c.s]:null;
   $('name').textContent=who?who.n:'';
   if(c.ch==='none')setPor(null);else if(c.ch==='keep'){}else if(who&&who.p)setPor(who.p);else if(who&&!who.p)setPor(null);
-  if(c.ch!=='keep'&&!c.na)setPos(c.pos,who&&who.f);
+  if(c.ch!=='keep'&&!c.na){const pp=c.pos||(c.s&&c.s===lastS?lastPos:null);setPos(pp,who&&who.f);lastPos=pp||'c'}
+  if(c.s)lastS=c.s;
   const pe=$('por');pe.classList.toggle('talk',!!(who&&who.p&&curP===who.p&&c.ch!=='none'));
   if(c.sym)setTimeout(()=>sym(c.sym,c.dir),c.na?100:350);
   curVoice=c.na?VOICE.NAR:(VOICE[c.s]||VOICE.NAR);
