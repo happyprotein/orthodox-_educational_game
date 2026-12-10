@@ -127,14 +127,26 @@ button:disabled{opacity:.45;cursor:not-allowed}
 #title,#endscr,#cardscr{position:absolute;inset:0;z-index:40;display:none;place-items:center;text-align:center;color:#f6e7c1;background:rgba(18,12,8,.55)}
 #title.on,#endscr.on,#cardscr.on{display:grid}
 #title h1{font:700 118px/1 var(--disp);margin:0;text-shadow:0 4px 18px #000;color:#f3dfa6}
-#title .sub{font:500 26px var(--disp);margin:10px 0 34px;text-shadow:0 2px 8px #000}
+#title .sub{font:500 26px var(--disp);margin:10px 0 30px;text-shadow:0 2px 8px #000}
 #title .gr{font-size:22px;opacity:.9;text-shadow:0 2px 6px #000}
-#title .bt{display:flex;gap:16px;justify-content:center}
+#title .bt{display:flex;gap:22px;justify-content:center;margin-bottom:24px}
 #title button{font-size:20px;padding:12px 30px}
-#cases{display:flex;gap:10px;justify-content:center;margin:0 0 18px}#cases button{font-size:16px;padding:7px 16px;opacity:.7}#cases button.on{opacity:1;outline:2px solid #e8c873}
+#cases{display:flex;gap:34px;justify-content:center;margin:0 0 20px}
+#cases .kc{display:flex;flex-direction:column;align-items:stretch;gap:0;width:250px;padding:0;background:#120c08;border:15px solid transparent;border-image:url(assets/ui/okvir.webp) 76 68 74 68 stretch;border-radius:0;opacity:.62;filter:saturate(.7);transition:opacity .25s,filter .25s,transform .25s,box-shadow .25s;box-shadow:0 6px 18px rgba(0,0,0,.55)}
+#cases .kc img{display:block;width:100%;height:116px;object-fit:cover}
+#cases .kc span{display:block;padding:9px 8px 10px;font:600 15px/1.25 var(--disp);letter-spacing:.03em;color:#f3dfa6}
+#cases .kc:hover{opacity:.9;transform:translateY(-3px)}
+#cases .kc.on{opacity:1;filter:none;box-shadow:0 0 26px rgba(232,200,115,.45),0 8px 24px rgba(0,0,0,.6)}
+#title .razd{display:block;width:min(340px,60vw);margin:-18px auto 14px;opacity:.95;filter:drop-shadow(0 2px 6px #000)}
+#title .bt button,#lng button,#endscr .row button{background:none;border:12px solid transparent;border-image:url(assets/ui/dugme.webp) 52 48 fill / 12px stretch;border-radius:0;box-shadow:none;color:#f6e7c1;text-shadow:0 1px 3px #000,0 0 8px rgba(0,0,0,.6);min-height:0}
+#title .bt button{font-size:20px;padding:4px 30px}
+#lng button{font-size:15px;padding:0 14px;filter:saturate(.45) brightness(.62)}
+#lng button.on{filter:none}
+#lng button:hover,#title .bt button:hover,#endscr .row button:hover{filter:brightness(1.12)}
+#endscr .row button{padding:2px 22px}
 #miniC .sl{min-height:120px;margin:12px 0;padding:12px;border:1px dashed #a88c55;font-size:21px;line-height:1.5;text-align:left}#miniC .sl i{color:#8a6d3b}
 #miniC .ph{display:inline-block;margin:5px;padding:8px 14px;font-size:18px}
-.lng{display:flex;gap:8px;justify-content:center;margin-top:18px}.lng button{font-size:15px;padding:5px 14px;min-height:34px;background:rgba(27,20,16,.6)}.lng button.on{background:var(--terra)}
+.lng{display:flex;gap:14px;justify-content:center;margin-top:6px}.lng button{font-size:15px;padding:5px 14px;min-height:34px;background:rgba(27,20,16,.6)}.lng button.on{background:var(--terra)}
 .small{font-size:14px;opacity:.75;margin-top:26px;text-shadow:0 1px 4px #000}
 #cardscr{background:rgba(18,12,8,.82);cursor:pointer}
 #cardscr .a{font:500 24px var(--disp);color:var(--gold);letter-spacing:.12em}
@@ -198,8 +210,9 @@ button:disabled{opacity:.45;cursor:not-allowed}
     <h1 data-u="title"></h1>
     <div class="gr">οὐδὲ ἰῶτα ἕν</div>
     <div class="sub" data-u="sub"></div>
+    <img class="razd" src="assets/ui/razdjelnik.webp" alt="">
     <div class="bt"><button id="bStart" class="r" data-u="start"></button><button id="bCont" style="display:none" data-u="cont"></button></div>
-    <div class="cases" id="cases"><button data-c="1" data-u="case1"></button><button data-c="2" data-u="case2"></button></div>
+    <div class="cases" id="cases"><button data-c="1" class="kc"><img src="assets/ui/kartica1.jpg" onerror="this.onerror=null;this.src='assets/bg/nikeja.jpg'" alt=""><span data-u="case1"></span></button><button data-c="2" class="kc"><img src="assets/ui/kartica2.jpg" onerror="this.onerror=null;this.src='assets/ui/splash2.jpg'" alt=""><span data-u="case2"></span></button></div>
     <div class="lng lat" id="lng"><button data-l="cyr">Ћирилица</button><button data-l="lat">Latinica</button><button data-l="en">English</button></div>
     <div class="small" data-u="proto"></div>
   </div></div>
