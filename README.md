@@ -46,3 +46,8 @@ Dugmad *Pojanje* i *Zvuk* gore desno posebno uključuju i isključuju muziku i z
 ---
 
 **English.** An Orthodox apologetics game in the manner of a Byzantine fresco: you play Philo, a notary at the Council of Nicaea (325). To publish, upload the contents of this folder to a GitHub repository, then enable *Settings → Pages → Deploy from a branch → main / (root)*. Optional chant recordings go in `assets/music/` (`atos.mp3`, `nikeja.mp3`, `sabor.mp3`, `epilog.mp3`); without them the game synthesizes its own ison and chant.
+
+
+## Slučajevi
+
+Na naslovnoj strani biraš slučaj: **Slučaj I · Nikeja 325.** ili **Slučaj II · Carigrad 381.** Na kraju Slučaja I pojavljuje se dugme koje vodi u Slučaj II.
