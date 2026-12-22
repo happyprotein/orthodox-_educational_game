@@ -24,7 +24,7 @@ const C = {
 
 const EV = {
   e1: { i: 'svitak', n: 'Stih iz „Talije“', d: 'Arijeva pjesma koju pjevaju lađari: „Bog nije uvijek bio Otac; bijaše kad ne bijaše Sina.“ (ἦν ποτε ὅτε οὐκ ἦν)' },
-  e2: { i: 'pismo', n: 'Pismo Aleksandru', d: 'Arije o Bogu: On je „jedini nerođen, jedini vječan, jedini nepromjenljiv“.' },
+  e2: { i: 'pismo', n: 'Pismo Aleksandru', d: 'Arije o Bogu: On je „jedini nerođen, jedini vječan“, i još „nepromjenljiv i neizmjenljiv“ (ἄτρεπτον καὶ ἀναλλοίωτον).' },
   e3: { i: 'pismo', n: 'Pismo Jevseviju', d: 'Arije o Sinu: „nije bio prije nego što je rođen“ i „iz nepostojećeg je“ (ἐξ οὐκ ὄντων).' },
   e4: { i: 'kodeks', n: 'Priče 8,22', d: '„Gospod me sazda kao početak puteva svojih.“ Arijev omiljeni stih.' },
   e5: { i: 'kodeks', n: 'Priče 8,25', d: '„Prije nego se gore utvrdiše, prije svih brda rađa me.“ Isti odlomak, tri stiha niže.' },
@@ -40,15 +40,15 @@ const EV = {
 };
 
 const TEO = {
-  pomisli: { n: 'Stupnjevi pomisli', t: `Oci razlikuju korake kojima pomisao osvaja čovjeka. Prilog (προσβολή) je prva slika ili riječ koja se javi u umu, i ona još nije grijeh. Sočetanije (συνδυασμός) je kad s njom počnemo razgovor. Slaganje (συγκατάθεσις) je pristanak volje. Plijen (αἰχμαλωσία) je kad nas pomisao odnese i protiv volje, a strast (πάθος) je kad to postane navika.\n\nZato podvižnici savjetuju da se pomisao presiječe već na prilogu, imenom Isusovim, prije nego što s njom uđemo u razgovor. Sa pomisli se ne raspravlja. Od nje se okreće ka Bogu.`, s: 'Jovan Lestvičnik, Lestvica 15; Marko Podvižnik, O duhovnom zakonu' },
+  pomisli: { n: 'Stupnjevi pomisli', t: `Oci razlikuju korake kojima pomisao osvaja čovjeka. Prilog (προσβολή) je prva slika ili riječ koja se javi u umu, i ona još nije grijeh. Sočetanije (συνδυασμός) je kad s njom počnemo razgovor. Slaganje (συγκατάθεσις) je pristanak volje. Plijen (αἰχμαλωσία) je kad nas pomisao odnese i protiv volje. Borba (πάλη) je otpor koji joj pružamo, a strast (πάθος) je kad pristanak postane navika.\n\nZato podvižnici savjetuju da se pomisao presiječe već na prilogu, prije nego što s njom uđemo u razgovor. Stari monasi Egipta odgovarali su joj kratkim stihom iz Pisma, a kasniji Oci imenom Isusovim. To se zove trezvenje (νῆψις) i čuvanje uma (φυλακὴ νοός).\n\nPrecizan redoslijed ovih stupnjeva zapisan je tek poslije Nikeje, ali opisuje borbu koju su podvižnici i tada poznavali.`, s: 'Jovan Lestvičnik, Lestvica 15; Marko Podvižnik, O duhovnom zakonu' },
   vjera: { n: 'Vjera i dijalektika', t: `Rufin i Sokrat Sholastik pričaju da je u Nikeji jedan prosti ispovjednik, bez ikakve škole, za nekoliko rečenica obratio filosofa kome nisu mogli odoljeti ni najučeniji episkopi. Filosof je potom rekao: dok su se sa mnom borili riječima, ja sam riječi odbijao riječima; ali kad je umjesto riječi iz usta izašla sila, riječi nisu mogle odoljeti sili.\n\nDijalektika može da sruši zabludu, ali ne može da rodi vjeru. Vjera se rađa iz susreta sa živim svjedočanstvom.`, s: 'Rufin, Crkvena istorija X, 3; Sokrat Sholastik, Crkvena istorija I, 8' },
   arijanstvo: { n: 'Šta je arijanstvo', t: `Arijanstvo je učenje aleksandrijskog prezvitera Arija (oko 256–336): Sin Božiji nije vječan, nego je stvoren „iz nepostojećeg“, prije vremena i prije svijeta, ali ipak stvoren. Samo je Otac pravi Bog, a Sin je Njegovo najuzvišenije djelo.\n\nArije je htio da sačuva jedinstvo Boga, oslanjajući se na grčku misao da je Bog jedan i nerođen. Prvi vaseljenski sabor u Nikeji (325) osudio je to učenje, ali je arijanstvo još decenijama imalo zaštitnike na carskom dvoru. U Carstvu ga je potisnuo Drugi vaseljenski sabor (Carigrad, 381), a germanski narodi koji su ga primili preko Vulfile napuštali su ga postepeno, sve do 7. vijeka.`, s: 'Sokrat Sholastik, Crkvena istorija I; Epifanije, Panarion 69' },
-  obozenje: { n: 'Oboženje (θέωσις)', t: `Atanasije je zapisao: „On je postao čovjek da bismo mi postali bogovi“ (Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν).\n\nTo ne znači da čovjek postaje Bog po prirodi, nego da po blagodati učestvuje u Božijem životu. Ali to je moguće samo ako je Onaj koji je postao čovjek pravi Bog. Zato je spor u Nikeji bio spor o spasenju: stvorenje ne može drugo stvorenje sjediniti s Bogom.`, s: 'Atanasije, O ovaploćenju Logosa 54' },
+  obozenje: { n: 'Oboženje (θεοποίησις)', t: `Atanasije je zapisao: „On je postao čovjek da bismo mi postali bogovi“ (Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν).\n\nTo ne znači da čovjek postaje Bog po prirodi, nego da po blagodati učestvuje u Božijem životu. Ali to je moguće samo ako je Onaj koji je postao čovjek pravi Bog. Zato je spor u Nikeji bio spor o spasenju: stvorenje ne može drugo stvorenje sjediniti s Bogom.\n\nAtanasije govori o θεοποίησις. Riječ θέωσις, koja je kasnije postala uobičajena, ulazi u upotrebu sa Grigorijem Bogoslovom.`, s: 'Atanasije, O ovaploćenju Logosa 54' },
   otac: { n: 'Otac je uvijek Otac', t: `Arije je tvrdio da „bijaše kad ne bijaše Sina“, pa da Bog nije uvijek bio Otac. Ali očinstvo nije uloga koju Bog dobija, nego ono što On jeste. Ako je Bog jednom postao Otac, onda se promijenio, a sam Arije ispovijeda da je Bog nepromjenljiv.\n\nAleksandar Aleksandrijski je dodavao: Sin je Riječ i Mudrost Božija. Bog bez Sina bio bi Bog bez Riječi i bez Mudrosti. Zato Crkva ispovijeda da je Sin rođen „prije svih vjekova“, a ne u nekom trenutku.`, s: 'Aleksandar, pismo Aleksandru Solunskom' },
   roditi: { n: 'Roditi i stvoriti', t: `Ono što je rođeno iste je prirode kao onaj ko ga rađa: čovjek rađa čovjeka. Ono što je stvoreno druge je prirode od onoga ko ga stvara: zidar ne rađa kuću, nego je gradi.\n\nZato Simvol kaže za Sina „rođen, a ne stvoren“ (γεννηθέντα, οὐ ποιηθέντα). Svijet je stvoren iz ničega. Sin je rođen iz Oca i iste je prirode s Njim.`, s: 'Atanasije, Protiv arijanaca II' },
   molitva: { n: 'Molitva kao dokaz', t: `Lex orandi, lex credendi: kako se Crkva moli, tako i vjeruje. Hrišćani su se Hristu klanjali od početka, u molitvi, pjesmi i krštenju.\n\nAko je Sin stvorenje, to klanjanje je idolopoklonstvo, jer se klanjamo tvari umjesto Tvorcu (Rim 1,25). Arije je htio da zadrži klanjanje, a odbaci Božanstvo. Dogma je samo imenovala ono što se u Crkvi već molilo.`, s: 'Atanasije, Protiv arijanaca' },
-  homoousios: { n: 'ὁμοούσιος — jednosuštan', t: `Riječi nema u Pismu, i to je Oce mučilo. Ali biblijske izraze („od Boga“, „sila“, „obraz“, „uvijek“) Arijeva strana je prihvatala, pa ih tumačila po svome. Atanasije bilježi kako su se pritom došaptavali i namigivali.\n\nZato je Sabor uzeo riječ koja se nije dala izvrnuti: Sin je „iz suštine Očeve“ i jednosuštan Ocu. Nebiblijska riječ je tu da sačuva biblijski smisao.\n\nNi prigovor da je riječ već bila odbačena nije bio prazan: sabor u Antiohiji 268. odbacio ju je kad je osudio Pavla Samosatskog, koji ju je razumio ili kao jedno lice Oca i Sina ili kao tvar koja se dijeli. Atanasije odgovara da se riječi sude po smislu: Antiohija je odbacila Pavlov smisao, Nikeja ispovijeda vjeru koju su čuvali i antiohijski oci.`, s: 'Atanasije, O odlukama Nikejskog sabora 19–20; O saborima 43–45' },
-  kenodoksija: { n: 'Kenodoksija', t: `Kenodoksija je sujeta, želja za tuđom pohvalom. Evagrije je ubraja među osam pomisli i primjećuje nešto podmuklo: ona jedina raste i iz same vrline. Čovjek koji je pobijedio sujetu počne da se hvali tom pobjedom.\n\nZato ne napada onoga ko gubi, nego onoga ko je upravo pobijedio. Lijek je skrivenost i tačnost u malim stvarima.`, s: 'Evagrije, Praktikos' },
+  homoousios: { n: 'ὁμοούσιος — jednosuštan', t: `Riječi nema u Pismu, i to je Oce mučilo. Ali biblijske izraze („od Boga“, „sila“, „obraz“, „uvijek“) Arijeva strana je prihvatala, pa ih tumačila po svome. Atanasije bilježi kako su se pritom došaptavali i namigivali.\n\nZato je Sabor uzeo riječ koja se nije dala izvrnuti: Sin je „iz suštine Očeve“ i jednosuštan Ocu. Nebiblijska riječ je tu da sačuva biblijski smisao.\n\nRiječ je imala i teret: sabor u Antiohiji 268. odbacio ju je kad je osudio Pavla Samosatskog. Oci različito objašnjavaju zašto. Po Ilariju, Pavle je njome stapao Oca i Sina u jedno. Po Atanasiju i Vasiliju, sporno je bilo to što bi iz nje slijedila neka suština starija i od Oca i od Sina, pa podijeljena između njih. Atanasije zaključuje da se riječi sude po smislu: ni jedno ni drugo Nikeja ne ispovijeda.\n\nNapomena: ovaj prigovor je posvjedočen tek oko 358. godine. To što ga Jevsevije iznosi već u Nikeji sloboda je ove igre.`, s: 'Atanasije, O odlukama Nikejskog sabora 19–20; O saborima 43–45; Ilarije, O saborima 81; Vasilije, Pismo 52' },
+  kenodoksija: { n: 'Kenodoksija (κενοδοξία)', t: `Kenodoksija je sujeta, želja za tuđom pohvalom. Evagrije je ubraja među osam pomisli i primjećuje nešto podmuklo: ona jedina raste i iz same vrline. Čovjek koji je pobijedio sujetu počne da se hvali tom pobjedom.\n\nZato ne napada onoga ko gubi, nego onoga ko je upravo pobijedio. Lijek je skrivenost i tačnost u malim stvarima.`, s: 'Evagrije, Praktikos' },
   jota: { n: 'Jedna jota', t: `ὁμοούσιος znači „iste suštine“, a ὁμοιούσιος „slične suštine“. Razlika je jedno slovo, jota.\n\nOko te jote vodiće se borba decenijama poslije Nikeje. Stranka „sličnosuštnika“ javlja se tek 350-ih godina. Mnoge od njih će Kapadokijci, Vasilije Veliki i njegovi drugovi, strpljivo privesti nikejskoj vjeri. Ali „sličan“ uvijek znači i „drugi“.`, s: 'Vasilije Veliki, pisma', g: true },
   anatema: { n: 'Anatema nije mržnja', t: `Anatema označava granicu zajednice: ovo učenje nije vjera Crkve. Ona ne izražava želju da čovjek propadne.\n\nCrkva i danas, na Nedjelju pravoslavlja, čita anateme, ali se u istim službama moli za obraćenje svih. Filon je pomenuo Arija u molitvi, i to je istinski kraj ovog slučaja.`, s: 'Jovan Zlatousti, Slovo o anatemi (pripisuje mu se)', g: true },
 };
@@ -87,7 +87,7 @@ S.uvod = [
 
 S.prolog = [
   { bg: 'kelija' },
-  { cap: 'Sveta Gora, ljeto Gospodnje 1341.' },
+  { cap: 'Sveta Gora, ljeto Gospodnje 1340.' },
   { s: 'TEODOR', t: 'Oče, opet je bio onaj kalabrijski učenjak u Kareji. Govorio je da je svjetlost na Tavoru stvorena.' },
   { s: 'TEODOR', t: 'Pitao sam ga da li je i on stvoren od iste svjetlosti, kad tako sija od pameti. Svi su se smijali.' },
   { s: 'NIL', t: 'I on?' },
@@ -324,7 +324,7 @@ S.dvoriste = [
 
 S.atos1 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Sveta Gora, 1341.' },
+  { cap: 'Sveta Gora, 1340.' },
   { s: 'TEODOR', t: 'Oče, Arije u ovim aktima nije ni zao ni glup. Zašto sam mislio da su jeretici glupi?' },
   { s: 'NIL', t: 'Zato što je lakše pobijediti glupog čovjeka. A ti voliš da pobjeđuješ.' },
   { s: 'TEODOR', t: '…' },
@@ -362,13 +362,13 @@ S.zidine = [
 S.noc1 = [
   { bg: 'filon_molitva', ch: null },
   { cap: 'Noć prije Sabora' },
-  { n: 'Vraćaš se u svoju sobu. Pališ uljanicu, uzimaš brojanicu i klečiš.' },
-  { n: 'Gospode Isuse Hriste, Sine Božiji, pomiluj me.' },
+  { n: 'Vraćaš se u svoju sobu. Pališ uljanicu, sjedaš na pod i pleteš uže, kako si naučio od monaha u Nitriji. Uz svaki pramen isti stih.' },
+  { n: 'Bože, pohitaj da me izbaviš. Gospode, pohitaj mi u pomoć.' },
   { bg: 'soba' },
-  { note: 'Sozercanje. U tišini molitve dolaze pomisli. Oci uče da pomisao osvaja korak po korak: prilog, sočetanije, slaganje, plijen. Presijeci je čim se pojavi, dok je još samo prilog. Molitvene riječi ne sijeci: pusti ih da uđu u srce.' },
+  { note: 'Čuvanje uma (φυλακὴ νοός). U tišini molitve dolaze pomisli. Oci uče da pomisao osvaja korak po korak: prilog, sočetanije, slaganje, plijen. Presijeci je čim se pojavi, dok je još samo prilog. Molitvene riječi ne sijeci: pusti ih da uđu u srce.' },
   { mini: 'pomisli:strah' },
   { teo: 'pomisli' },
-  { n: 'Uljanica dogorijeva. Zaspiš na podu, sa brojanicom u ruci.' },
+  { n: 'Uljanica dogorijeva. Zaspiš na podu, sa užetom u rukama i psalmom na usnama.' },
   { go: 'r1_uvod' },
 ];
 
@@ -389,7 +389,7 @@ S.T.r1 = {
   title: 'Svjedočenje: „O jedinom Bogu“',
   who: 'ARIJE',
   st: [
-    '„Ispovijedam jednoga Boga: jedinog nerođenog, jedinog vječnog, jedinog nepromjenljivog.“',
+    '„Ispovijedam jednoga Boga: jedinog nerođenog, jedinog vječnog, nepromjenljivog.“',
     '„Sin je savršeno stvorenje Božije, ali ne kao jedno od stvorenja.“',
     '„Bijaše kad ne bijaše. Sin nije bio prije nego što je rođen.“',
     '„Zato Bog nije uvijek bio Otac. Postao je Otac kad je rodio Sina.“',
@@ -400,7 +400,7 @@ S.T.r1 = {
       { s: 'FILON', t: 'Jedini vječan? Samo Otac?' },
       { s: 'ARIJE', t: 'Samo Otac je bez početka. To ispovijeda i vaš episkop, zar ne?' },
       { s: 'ALEKSANDAR', t: 'Ispovijedam da je Otac bez početka. Ali nije samo On vječan.' },
-      { s: 'PAMFIL', t: '(šapuće) Zapisujem: „jedini nepromjenljiv“. Lijepo zvuči. Gdje sam to već čuo?' },
+      { s: 'PAMFIL', t: '(šapuće) Zapisujem: „nepromjenljiv“. Lijepo zvuči. Gdje sam to već čuo?' },
     ],
     1: [
       { s: 'FILON', t: 'Stvorenje, ali ne kao jedno od stvorenja? Kako to?' },
@@ -433,7 +433,7 @@ S.T.r1 = {
   layers: [
     { at: 3, ev: 'e2', rep: [3, '„Otac je za Sina kao graditelj za zgradu. Graditelj se ne mijenja.“', '3b'], teo: 'otac', then: [
       { fx: 'stani' },
-      { s: 'FILON', t: 'Prezviteru, u pismu našem episkopu napisao si da je Bog jedini nepromjenljiv.' },
+      { s: 'FILON', t: 'Prezviteru, u pismu našem episkopu napisao si da je Bog nepromjenljiv.' },
       { s: 'FILON', t: 'A sad kažeš da Bog jednom nije bio Otac, pa je postao Otac. Ako je postao nešto što nije bio, onda se promijenio.' },
       { fx: 'shake', who: 'ARIJE' },
       { n: 'Žagor među episkopima.' },
@@ -502,7 +502,7 @@ S.r1_finale = [
 
 S.atos2 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Sveta Gora, 1341.' },
+  { cap: 'Sveta Gora, 1340.' },
   { s: 'TEODOR', t: 'Filon ga je pobijedio, oče! Samo njegovim riječima. Kao što je Atanasije rekao.' },
   { s: 'NIL', t: 'A šta misliš, šta je Filon radio poslije sjednice?' },
   { s: 'TEODOR', t: 'Slavio, valjda.' },
@@ -600,24 +600,24 @@ S.r2 = [
   { s: 'JK', t: 'Ima još nešto, i to me najviše muči. Prije pedeset sedam godina sabor u Antiohiji osudio je Pavla Samosatskog. I odbacio je baš ovu riječ, ὁμοούσιος.' },
   { s: 'JK', t: 'Ti oci su bili pravoslavni. Hoćemo li danas ispovijedati ono što su oni zabranili?' },
   { n: 'Po dvorani prolazi žamor. Jevsevije Nikomidijski se zavaljuje u klupu i čeka.' },
-  { s: 'FILON', t: '(Ovo nije trik. Ovo je istina, i ozbiljna je. Šta je Pavle tom riječju htio da kaže?)' },
+  { s: 'FILON', t: '(Ovo nije trik. Ovo je istina, i ozbiljna je. Šta su Oci u Antiohiji čuli u toj riječi?)' },
   { choice: [
-    { t: '„Oci su odbacili Pavlov smisao, ne riječ.“', do: [
+    { t: '„Oci su odbacili jedan smisao, ne istinu.“', do: [
       { fx: 'stani' },
-      { s: 'FILON', t: 'Pavle je riječju „jednosuštan“ htio da kaže nešto drugo, preosvećeni: ili da su Otac i Sin jedno te isto lice, ili da je suština neka tvar koja prethodi i Ocu i Sinu, pa se na njih dijeli.' },
-      { s: 'FILON', t: 'Antiohijski oci su odbacili taj smisao. Mi ga odbacujemo i danas. I oni i mi ispovijedamo da je Sin pravi Bog, a ne čovjek kroz koga je Bog samo djelovao.' },
-      { s: 'ATANASIJE', t: 'Riječi se sude po smislu u kome su izgovorene, oci. I jedni i drugi Oci čuvali su istog Hrista, svaki od svoje jeresi.' },
+      { s: 'FILON', t: 'O tome se različito priča, preosvećeni. Jedni kažu da je Pavle tom riječju stapao Oca i Sina u jedno. Drugi, da su se Oci bojali neke suštine koja bi bila prije Oca i Sina, pa se na njih dijelila.' },
+      { s: 'FILON', t: 'Ma koje od toga bilo, oni su ga odbacili, a odbacujemo ga i mi. I oni i mi ispovijedamo da je Sin pravi Bog, a ne čovjek kroz koga je Bog samo djelovao.' },
+      { s: 'ATANASIJE', t: 'Riječi se sude po smislu u kome su izgovorene, oci. I jedni i drugi Oci čuvali su vjeru u istog Hrista, svaki protiv jeresi svoga vremena.' },
       { s: 'JK', t: 'Dakle, ista riječ, a druga vjera iza nje. Kao što su oni prihvatali riječi iz Pisma, a tumačili ih po svome.' },
       { pov: 1 } ] },
     { t: '„Antiohija nije bila vaseljenski sabor.“', do: [
       { trez: -1 },
       { s: 'JK', t: 'Ni ovaj nije, mladiću, dok ga Crkva ne primi. Ako se sabori mjere samo brojem episkopa, sutra će nas neko nadglasati.' },
-      { s: 'ATANASIJE', t: '(tiho) Ne ruši Antiohiju, Filone. Pitaj šta je Pavle mislio.' },
-      { s: 'FILON', t: 'Oprostite, preosvećeni. Pavle je tom riječju htio da kaže da su Otac i Sin jedno lice, ili da je suština tvar koja se dijeli. Oci su odbacili taj smisao, ne vjeru da je Sin pravi Bog.' } ] },
+      { s: 'ATANASIJE', t: '(tiho) Ne ruši Antiohiju, Filone. Pitaj šta su Oci tamo odbacili.' },
+      { s: 'FILON', t: 'Oprostite, preosvećeni. Oci su odbacili smisao po kome bi se Otac i Sin stopili u jedno, ili bi se neka suština dijelila između njih. Nisu odbacili vjeru da je Sin pravi Bog.' } ] },
     { t: '„To je bilo davno. Danas su druga vremena.“', do: [
       { trez: -1 },
       { s: 'JK', t: 'Vjera nije moda, mladiću. Ako je istina bila drukčija prije pedeset godina, kakva će biti za pedeset godina?' },
-      { s: 'ATANASIJE', t: '(ustaje) Jevsevije je u pravu, Filone. Oci, Pavle je riječju „jednosuštan“ htio da kaže drugo nego mi. Antiohija je odbacila smisao, ne istinu da je Sin pravi Bog.' },
+      { s: 'ATANASIJE', t: '(ustaje) Jevsevije je u pravu, Filone. Oci, u Antiohiji se riječ „jednosuštan“ čula drugačije nego što je mi izgovaramo. Odbačen je taj smisao, ne istina da je Sin pravi Bog.' },
       { s: 'FILON', t: '(Atanasije me je izvukao. Opet.)' } ] },
   ] },
   { s: 'JK', t: '(dugo ćuti) … Potpisaću. Ali napisaću svojoj pastvi kako sam to razumio.' },
@@ -630,7 +630,7 @@ S.r2 = [
 
 S.atos3 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Sveta Gora, 1341.' },
+  { cap: 'Sveta Gora, 1340.' },
   { s: 'TEODOR', t: 'Jedna jota, oče. Zbog jednog slova…' },
   { s: 'NIL', t: 'Kad ljekar pogriješi jednu kap u lijeku, je li to sitnica?' },
   { s: 'TEODOR', t: 'Nije.' },
@@ -704,7 +704,7 @@ S.epilog = [
   ] },
   { mus: 'kraj' },
   { bg: 'kelija', ch: null },
-  { cap: 'Sveta Gora, 1341.' },
+  { cap: 'Sveta Gora, 1340.' },
   { if: 'ime', then: [ { s: 'TEODOR', t: '(U margini akata, sitnim slovima: „i notarij Filon zatvori usta jeretiku“. Stidim se, a nisam ja to pisao.)' } ] },
   { s: 'NIL', t: 'Pa? Ko je pobijedio u Nikeji?' },
   { choice: [
@@ -767,7 +767,7 @@ const MINI = {
     q: 'Pregledaj Pamfilov čistopis. Nađi grešku.',
     text: 'Πιστεύομεν εἰς ἕνα Θεὸν Πατέρα παντοκράτορα, πάντων ὁρατῶν τε καὶ ἀοράτων ποιητήν· καὶ εἰς ἕνα Κύριον Ἰησοῦν Χριστόν, τὸν Υἱὸν τοῦ Θεοῦ, γεννηθέντα ἐκ τοῦ Πατρὸς μονογενῆ, τουτέστιν ἐκ τῆς οὐσίας τοῦ Πατρός, Θεὸν ἐκ Θεοῦ, φῶς ἐκ φωτός, Θεὸν ἀληθινὸν ἐκ Θεοῦ ἀληθινοῦ, γεννηθέντα οὐ ποιηθέντα, ὁμοιούσιον τῷ Πατρί…',
     bad: 'ὁμοιούσιον',
-    tr: '„Vjerujemo u jednoga Boga Oca Svedržitelja, Tvorca svega vidljivoga i nevidljivoga; i u jednoga Gospoda Isusa Hrista, Sina Božijeg, rođenog od Oca kao Jedinorodnog, to jest iz suštine Očeve, Boga od Boga, Svjetlost od Svjetlosti, Boga istinitog od Boga istinitog, rođenog, a ne stvorenog, jednosušnog Ocu…“',
+    tr: '„Vjerujemo u jednoga Boga Oca Svedržitelja, Tvorca svega vidljivoga i nevidljivoga; i u jednoga Gospoda Isusa Hrista, Sina Božijeg, rođenog od Oca kao Jedinorodnog, to jest iz suštine Očeve, Boga od Boga, Svjetlost od Svjetlosti, Boga istinitog od Boga istinitog, rođenog, a ne stvorenog, jednosuštnog Ocu…“',
   },
 };
 

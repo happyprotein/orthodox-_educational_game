@@ -24,7 +24,7 @@ const C = {
 
 const EV = {
   e1: { i: 'svitak', n: 'A verse from the “Thalia”', d: 'Arius’s song, sung by the boatmen: “God was not always Father; there was when the Son was not.” (ἦν ποτε ὅτε οὐκ ἦν)' },
-  e2: { i: 'pismo', n: 'Letter to Alexander', d: 'Arius on God: He is “alone unbegotten, alone eternal, alone unchangeable.”' },
+  e2: { i: 'pismo', n: 'Letter to Alexander', d: 'Arius on God: He is “alone unbegotten, alone eternal”, and moreover “unalterable and unchangeable” (ἄτρεπτον καὶ ἀναλλοίωτον).' },
   e3: { i: 'pismo', n: 'Letter to Eusebius', d: 'Arius on the Son: “He was not before He was begotten” and “He is from nothing” (ἐξ οὐκ ὄντων).' },
   e4: { i: 'kodeks', n: 'Proverbs 8:22', d: '“The Lord created me as the beginning of his ways.” Arius’s favorite verse.' },
   e5: { i: 'kodeks', n: 'Proverbs 8:25', d: '“Before the mountains were settled, before all the hills, he begets me.” The same passage, three verses later.' },
@@ -40,14 +40,14 @@ const EV = {
 };
 
 const TEO = {
-  pomisli: { n: 'The stages of a thought', t: `The Fathers distinguish the steps by which a thought conquers a man. The suggestion (προσβολή) is the first image or word that appears in the mind, and it is not yet a sin. Coupling (συνδυασμός) is when we begin to converse with it. Assent (συγκατάθεσις) is the consent of the will. Captivity (αἰχμαλωσία) is when the thought carries us off even against our will, and passion (πάθος) is when this becomes a habit.\n\nThat is why the ascetics advise cutting a thought off at the suggestion, with the name of Jesus, before we enter into conversation with it. One does not argue with a thought. One turns from it to God.`, s: 'John Climacus, The Ladder 15; Mark the Ascetic, On the Spiritual Law' },
+  pomisli: { n: 'The stages of a thought', t: `The Fathers distinguish the steps by which a thought conquers a man. The suggestion (προσβολή) is the first image or word that appears in the mind, and it is not yet a sin. Coupling (συνδυασμός) is when we begin to converse with it. Assent (συγκατάθεσις) is the consent of the will. Captivity (αἰχμαλωσία) is when the thought carries us off even against our will. Struggle (πάλη) is the resistance we offer it, and passion (πάθος) is when assent becomes a habit.\n\nThat is why the ascetics advise cutting a thought off at the suggestion, before we enter into conversation with it. The old monks of Egypt answered it with a short verse of Scripture, and later Fathers with the name of Jesus. This is called watchfulness (νῆψις) and the guarding of the mind (φυλακὴ νοός).\n\nThe exact order of these stages was written down only after Nicaea, but it describes a struggle the ascetics already knew.`, s: 'John Climacus, The Ladder 15; Mark the Ascetic, On the Spiritual Law' },
   vjera: { n: 'Faith and dialectic', t: `Rufinus and Socrates Scholasticus relate that at Nicaea a simple confessor with no schooling at all converted, in a few sentences, a philosopher whom even the most learned bishops could not withstand. The philosopher said afterward: as long as they fought me with words, I countered words with words; but when power came out of that mouth instead of words, words could not resist power.\n\nDialectic can tear down an error, but it cannot give birth to faith. Faith is born of an encounter with a living witness.`, s: 'Rufinus, Church History X, 3; Socrates Scholasticus, Church History I, 8' },
   arijanstvo: { n: 'What is Arianism', t: `Arianism is the teaching of the Alexandrian presbyter Arius (c. 256–336): the Son of God is not eternal, but was created “from nothing”, before time and before the world, yet still created. Only the Father is true God; the Son is His most exalted work.\n\nArius wanted to protect the oneness of God, drawing on the Greek idea that God is one and unbegotten. The First Ecumenical Council at Nicaea (325) condemned this teaching, yet Arianism kept protectors at the imperial court for decades. Within the Empire it was overcome by the Second Ecumenical Council (Constantinople, 381), while the Germanic peoples who had received it through Ulfilas abandoned it gradually, as late as the 7th century.`, s: 'Socrates Scholasticus, Church History I; Epiphanius, Panarion 69' },
-  obozenje: { n: 'Deification (θέωσις)', t: `Athanasius wrote: “He became man that we might become gods” (Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν).\n\nThis does not mean that man becomes God by nature, but that by grace he shares in God’s life. Yet that is possible only if the One who became man is true God. This is why the dispute at Nicaea was a dispute about salvation: a creature cannot unite another creature with God.`, s: 'Athanasius, On the Incarnation 54' },
+  obozenje: { n: 'Deification (θεοποίησις)', t: `Athanasius wrote: “He became man that we might become gods” (Αὐτὸς γὰρ ἐνηνθρώπησεν, ἵνα ἡμεῖς θεοποιηθῶμεν).\n\nThis does not mean that man becomes God by nature, but that by grace he shares in God’s life. Yet that is possible only if the One who became man is true God. This is why the dispute at Nicaea was a dispute about salvation: a creature cannot unite another creature with God.\n\nAthanasius speaks of θεοποίησις. The word θέωσις, which later became the usual one, enters use with Gregory the Theologian.`, s: 'Athanasius, On the Incarnation 54' },
   otac: { n: 'The Father is always Father', t: `Arius claimed that “there was when the Son was not”, and so that God was not always Father. But fatherhood is not a role God acquires; it is what He is. If God once became Father, then He changed, and Arius himself confesses that God is unchangeable.\n\nAlexander of Alexandria added: the Son is the Word and Wisdom of God. God without the Son would be God without His Word and without His Wisdom. That is why the Church confesses that the Son is begotten “before all ages”, not at some moment in time.`, s: 'Alexander, Letter to Alexander of Thessalonica' },
   roditi: { n: 'To beget and to make', t: `What is begotten has the same nature as the one who begets it: a man begets a man. What is made has a different nature from its maker: a builder does not beget a house, he builds it.\n\nThat is why the Creed says of the Son “begotten, not made” (γεννηθέντα, οὐ ποιηθέντα). The world was made from nothing. The Son is begotten of the Father and shares His nature.`, s: 'Athanasius, Against the Arians II' },
   molitva: { n: 'Prayer as evidence', t: `Lex orandi, lex credendi: as the Church prays, so she believes. Christians worshipped Christ from the very beginning, in prayer, in hymns and in baptism.\n\nIf the Son is a creature, that worship is idolatry, for we would be serving the creature rather than the Creator (Rom 1:25). Arius wanted to keep the worship and deny the divinity. Dogma only named what the Church was already praying.`, s: 'Athanasius, Against the Arians' },
-  homoousios: { n: 'ὁμοούσιος — of one essence', t: `The word is not in Scripture, and that troubled the Fathers. But every biblical phrase (“from God”, “power”, “image”, “always”) the Arian party accepted, and then read in its own way. Athanasius records how they whispered and winked at one another as they did so.\n\nSo the Council chose a word that could not be twisted: the Son is “from the essence of the Father” and of one essence with the Father. The unbiblical word is there to guard the biblical meaning.\n\nNor was the objection that the word had already been rejected an empty one: the council of Antioch in 268 rejected it when it condemned Paul of Samosata, who took it to mean either a single person of Father and Son or a stuff to be divided. Athanasius answers that words are judged by their sense: Antioch rejected Paul’s meaning, while Nicaea confesses the faith the fathers of Antioch also guarded.`, s: 'Athanasius, On the Decrees of the Nicene Synod 19–20; On the Synods 43–45' },
+  homoousios: { n: 'ὁμοούσιος — of one essence', t: `The word is not in Scripture, and that troubled the Fathers. But every biblical phrase (“from God”, “power”, “image”, “always”) the Arian party accepted, and then read in its own way. Athanasius records how they whispered and winked at one another as they did so.\n\nSo the Council chose a word that could not be twisted: the Son is “from the essence of the Father” and of one essence with the Father. The unbiblical word is there to guard the biblical meaning.\n\nThe word also carried a burden: the council of Antioch in 268 rejected it when it condemned Paul of Samosata. The Fathers explain the reason differently. According to Hilary, Paul used it to merge the Father and the Son into one. According to Athanasius and Basil, the trouble was that it seemed to imply an essence older than both Father and Son, divided between them. Athanasius concludes that words are judged by their sense: Nicaea confesses neither.\n\nNote: this objection is attested only from about 358. That Eusebius raises it already at Nicaea is this game’s own liberty.`, s: 'Athanasius, On the Decrees of the Nicene Synod 19–20; On the Synods 43–45; Hilary, On the Synods 81; Basil, Letter 52' },
   kenodoksija: { n: 'Vainglory (κενοδοξία)', t: `Vainglory is the craving for the praise of others. Evagrius counts it among the eight thoughts and notices something insidious: it alone grows out of virtue itself. A man who has defeated vainglory begins to boast of that victory.\n\nSo it does not attack the one who loses, but the one who has just won. Its remedy is hiddenness and faithfulness in small things.`, s: 'Evagrius, Praktikos' },
   jota: { n: 'One iota', t: `ὁμοούσιος means “of the same essence”, ὁμοιούσιος “of similar essence”. The difference is one letter, an iota.\n\nThe struggle over that iota would go on for decades after Nicaea. The “Homoiousian” party appears only in the 350s. Many of them would be patiently brought back to the faith of Nicaea by the Cappadocians, Basil the Great and his companions. But “similar” always also means “other”.`, s: 'Basil the Great, Letters', g: true },
   anatema: { n: 'Anathema is not hatred', t: `An anathema marks the boundary of communion: this teaching is not the faith of the Church. It does not express a wish that a person be lost.\n\nTo this day the Church reads the anathemas on the Sunday of Orthodoxy, yet in the very same services she prays for the conversion of all. Philo remembered Arius in prayer, and that is the true ending of this case.`, s: 'John Chrysostom, Homily on Anathema (attributed)', g: true },
@@ -87,7 +87,7 @@ S.uvod = [
 
 S.prolog = [
   { bg: 'kelija' },
-  { cap: 'Mount Athos, in the year of the Lord 1341' },
+  { cap: 'Mount Athos, in the year of the Lord 1340' },
   { s: 'TEODOR', t: 'Father, that Calabrian scholar was in Karyes again. He said the light on Mount Tabor was created.' },
   { s: 'TEODOR', t: 'I asked him whether he was made of the same light, since he shines so brightly with cleverness. Everyone laughed.' },
   { s: 'NIL', t: 'And he?' },
@@ -324,7 +324,7 @@ S.dvoriste = [
 
 S.atos1 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Mount Athos, 1341' },
+  { cap: 'Mount Athos, 1340' },
   { s: 'TEODOR', t: 'Father, Arius in these acts is neither wicked nor stupid. Why did I think heretics were stupid?' },
   { s: 'NIL', t: 'Because it is easier to defeat a stupid man. And you like to win.' },
   { s: 'TEODOR', t: '…' },
@@ -362,13 +362,13 @@ S.zidine = [
 S.noc1 = [
   { bg: 'filon_molitva', ch: null },
   { cap: 'The night before the Council' },
-  { n: 'You return to your room. You light the lamp, take your prayer rope and kneel.' },
-  { n: 'Lord Jesus Christ, Son of God, have mercy on me.' },
+  { n: 'You return to your room. You light the lamp, sit on the floor and plait rope, as the monks of Nitria taught you. With every strand, the same verse.' },
+  { n: 'O God, come to my help. O Lord, make haste to help me.' },
   { bg: 'soba' },
-  { note: 'Contemplation. In the silence of prayer, thoughts come. The Fathers teach that a thought conquers step by step: suggestion, coupling, assent, captivity. Cut it off as soon as it appears, while it is still only a suggestion. Do not cut off the words of prayer: let them enter the heart.' },
+  { note: 'Guarding the mind (φυλακὴ νοός). In the silence of prayer, thoughts come. The Fathers teach that a thought conquers step by step: suggestion, coupling, assent, captivity. Cut it off as soon as it appears, while it is still only a suggestion. Do not cut off the words of prayer: let them enter the heart.' },
   { mini: 'pomisli:strah' },
   { teo: 'pomisli' },
-  { n: 'The lamp burns down. You fall asleep on the floor, the prayer rope in your hand.' },
+  { n: 'The lamp burns down. You fall asleep on the floor, the rope in your hands and the psalm on your lips.' },
   { go: 'r1_uvod' },
 ];
 
@@ -389,7 +389,7 @@ S.T.r1 = {
   title: 'Testimony: “On the One God”',
   who: 'ARIJE',
   st: [
-    '“I confess one God: alone unbegotten, alone eternal, alone unchangeable.”',
+    '“I confess one God: alone unbegotten, alone eternal, unchangeable.”',
     '“The Son is a perfect creature of God, but not as one of the creatures.”',
     '“There was when He was not. The Son did not exist before He was begotten.”',
     '“Therefore God was not always Father. He became Father when He begot the Son.”',
@@ -400,7 +400,7 @@ S.T.r1 = {
       { s: 'FILON', t: 'Alone eternal? Only the Father?' },
       { s: 'ARIJE', t: 'Only the Father is without beginning. Your own bishop confesses that, does he not?' },
       { s: 'ALEKSANDAR', t: 'I confess that the Father is without beginning. But He is not the only one who is eternal.' },
-      { s: 'PAMFIL', t: '(whispers) I’m writing: “alone unchangeable.” Sounds nice. Where have I heard that before?' },
+      { s: 'PAMFIL', t: '(whispers) I’m writing: “unchangeable.” Sounds nice. Where have I heard that before?' },
     ],
     1: [
       { s: 'FILON', t: 'A creature, but not as one of the creatures? How so?' },
@@ -433,7 +433,7 @@ S.T.r1 = {
   layers: [
     { at: 3, ev: 'e2', rep: [3, '“The Father is to the Son as a builder to a building. The builder does not change.”', '3b'], teo: 'otac', then: [
       { fx: 'stani' },
-      { s: 'FILON', t: 'Presbyter, in your letter to our bishop you wrote that God alone is unchangeable.' },
+      { s: 'FILON', t: 'Presbyter, in your letter to our bishop you wrote that God is unchangeable.' },
       { s: 'FILON', t: 'And now you say that God once was not Father, and then became Father. If He became something He was not, then He changed.' },
       { fx: 'shake', who: 'ARIJE' },
       { n: 'A murmur among the bishops.' },
@@ -502,7 +502,7 @@ S.r1_finale = [
 
 S.atos2 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Mount Athos, 1341' },
+  { cap: 'Mount Athos, 1340' },
   { s: 'TEODOR', t: 'Philo beat him, Father! With his own words. Just as Athanasius said.' },
   { s: 'NIL', t: 'And what do you think Philo did after the session?' },
   { s: 'TEODOR', t: 'Celebrated, I suppose.' },
@@ -600,24 +600,24 @@ S.r2 = [
   { s: 'JK', t: 'There is one more thing, and it troubles me most. Fifty-seven years ago a council in Antioch condemned Paul of Samosata. And it rejected this very word, ὁμοούσιος.' },
   { s: 'JK', t: 'Those fathers were Orthodox. Shall we confess today what they forbade?' },
   { n: 'A murmur runs through the hall. Eusebius of Nicomedia leans back on his bench and waits.' },
-  { s: 'FILON', t: '(This is no trick. It is true, and it is serious. What did Paul mean by that word?)' },
+  { s: 'FILON', t: '(This is no trick. It is true, and it is serious. What did the fathers at Antioch hear in that word?)' },
   { choice: [
-    { t: '“The fathers rejected Paul’s meaning, not the word.”', do: [
+    { t: '“The fathers rejected one meaning, not the truth.”', do: [
       { fx: 'stani' },
-      { s: 'FILON', t: 'By “of one essence” Paul meant something else, Your Grace: either that Father and Son are one and the same person, or that essence is some stuff prior to both Father and Son, divided between them.' },
-      { s: 'FILON', t: 'The fathers of Antioch rejected that meaning. We reject it today as well. They and we both confess that the Son is true God, not a man through whom God merely acted.' },
-      { s: 'ATANASIJE', t: 'Words are judged by the sense in which they are spoken, fathers. Both councils guarded the same Christ, each against its own heresy.' },
+      { s: 'FILON', t: 'It is told in different ways, Your Grace. Some say that Paul used the word to merge the Father and the Son into one. Others, that the fathers feared some essence prior to Father and Son, divided between them.' },
+      { s: 'FILON', t: 'Whichever it was, they rejected it, and so do we. They and we both confess that the Son is true God, not a man through whom God merely acted.' },
+      { s: 'ATANASIJE', t: 'Words are judged by the sense in which they are spoken, fathers. Both councils guarded the faith in the same Christ, each against the heresy of its day.' },
       { s: 'JK', t: 'So: the same word, and a different faith behind it. Just as they accepted the words of Scripture and read them their own way.' },
       { pov: 1 } ] },
     { t: '“Antioch was not an ecumenical council.”', do: [
       { trez: -1 },
       { s: 'JK', t: 'Nor is this one, young man, until the Church receives it. If councils are measured only by the number of bishops, tomorrow someone will outvote us.' },
-      { s: 'ATANASIJE', t: '(quietly) Do not tear down Antioch, Philo. Ask what Paul meant.' },
-      { s: 'FILON', t: 'Forgive me, Your Grace. Paul used the word to mean that Father and Son are one person, or that essence is a stuff to be divided. The fathers rejected that meaning, not the faith that the Son is true God.' } ] },
+      { s: 'ATANASIJE', t: '(quietly) Do not tear down Antioch, Philo. Ask what the fathers there rejected.' },
+      { s: 'FILON', t: 'Forgive me, Your Grace. The fathers rejected a meaning in which Father and Son would merge into one, or some essence would be divided between them. They did not reject the faith that the Son is true God.' } ] },
     { t: '“That was long ago. Times have changed.”', do: [
       { trez: -1 },
       { s: 'JK', t: 'Faith is not a fashion, young man. If the truth was different fifty years ago, what will it be fifty years from now?' },
-      { s: 'ATANASIJE', t: '(rising) Eusebius is right, Philo. Fathers, by “of one essence” Paul meant something other than we do. Antioch rejected that meaning, not the truth that the Son is true God.' },
+      { s: 'ATANASIJE', t: '(rising) Eusebius is right, Philo. Fathers, at Antioch “of one essence” was heard otherwise than we speak it. That meaning was rejected, not the truth that the Son is true God.' },
       { s: 'FILON', t: '(Athanasius pulled me out. Again.)' } ] },
   ] },
   { s: 'JK', t: '(a long silence) … I will sign. But I will write to my flock how I understood it.' },
@@ -630,7 +630,7 @@ S.r2 = [
 
 S.atos3 = [
   { bg: 'kelija', ch: null },
-  { cap: 'Mount Athos, 1341' },
+  { cap: 'Mount Athos, 1340' },
   { s: 'TEODOR', t: 'One iota, Father. Over a single letter…' },
   { s: 'NIL', t: 'When a physician is off by one drop in a medicine, is that a trifle?' },
   { s: 'TEODOR', t: 'No.' },
@@ -704,7 +704,7 @@ S.epilog = [
   ] },
   { mus: 'kraj' },
   { bg: 'kelija', ch: null },
-  { cap: 'Mount Athos, 1341' },
+  { cap: 'Mount Athos, 1340' },
   { if: 'ime', then: [ { s: 'TEODOR', t: '(In the margin of the acts, in tiny letters: “and the notary Philo silenced the heretic.” I am ashamed, and I didn’t even write it.)' } ] },
   { s: 'NIL', t: 'Well? Who won at Nicaea?' },
   { choice: [
